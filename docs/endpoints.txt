@@ -1,0 +1,27 @@
+http://localhost:8080/hello
+HTTP 200  Hello, World!
+
+http://localhost:8080/hello?name=Petya
+HTTP 200  Hello, Petya!
+
+http://localhost:8080/update-array?s=first
+HTTP 200  Добавлено в ArrayList: first (всего элементов: 1)
+
+http://localhost:8080/update-array?s=second
+HTTP 200  Добавлено в ArrayList: second (всего элементов: 2)
+
+http://localhost:8080/show-array
+HTTP 200  ArrayList: [first, second]
+
+http://localhost:8080/update-map?s=alpha
+HTTP 200  Добавлено в HashMap: alpha под ключом 1
+
+http://localhost:8080/update-map?s=beta
+HTTP 200  Добавлено в HashMap: beta под ключом 2
+
+http://localhost:8080/show-map
+HTTP 200  HashMap: {1=alpha, 2=beta}
+
+http://localhost:8080/show-all-lenght
+HTTP 200  Количество элементов: ArrayList = 2, HashMap = 2
+
